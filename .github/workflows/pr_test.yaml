@@ -613,7 +613,7 @@ jobs:
           test -d vllm-ascend/covstub
 
       - name: Recommend tests for current PR with plug
-        uses: lb-actions/precision-test@v1.1.4
+        uses: lb-actions/precision-test@v1.1.7
         with:
           operator-repo-root: ${{ github.workspace }}
           repo: vllm_ascend
