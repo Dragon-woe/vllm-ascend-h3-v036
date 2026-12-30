@@ -106,7 +106,7 @@ def _carry_scheduler_annotations(
             setattr(scheduler_config, name, value)
 
 
-if vllm_version_is("0.36.0rc0"):
+if vllm_version_is("0.36.0rc0") or vllm_version_is("0.36.0rc1") or vllm_version_is("0.36.0"):
     _OriginalPlanKVCache = _kv_cache_planning.plan_kv_cache
     _PATCHED = False
 

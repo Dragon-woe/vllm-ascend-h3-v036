@@ -13,7 +13,7 @@ from vllm.v1 import kv_cache_interface as kvi
 
 from vllm_ascend.utils import vllm_version_is
 
-if vllm_version_is("0.36.0rc0"):
+if vllm_version_is("0.36.0rc0") or vllm_version_is("0.36.0rc1") or vllm_version_is("0.36.0"):
     # v0.36.0rc0 dropped ``KVCacheGroup.distinct_specs`` (the deduplicated
     # per-layer spec tuple); Ascend pool scheduling and the layerwise key
     # builders still consume it, so restore the main-lane property.

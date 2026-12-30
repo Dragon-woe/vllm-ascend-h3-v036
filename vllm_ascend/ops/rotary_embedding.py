@@ -463,7 +463,7 @@ class AscendGemma4RotaryEmbedding(Gemma4RotaryEmbedding):
         scaling_factor: float = 1.0,
     ) -> None:
         # v0.36.0rc0 added `scaling_factor` to the upstream proportional RoPE.
-        if vllm_version_is("0.36.0rc0"):
+        if vllm_version_is("0.36.0rc0") or vllm_version_is("0.36.0rc1") or vllm_version_is("0.36.0"):
             super().__init__(head_size, rotary_dim, max_position_embeddings, base, is_neox_style, dtype, scaling_factor)
         else:
             super().__init__(head_size, rotary_dim, max_position_embeddings, base, is_neox_style, dtype)
